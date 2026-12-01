@@ -19,6 +19,7 @@
 | 6주차 | 2026-11-09 | [1744. 수 묶기](problems/week06/README.md) | Gold IV | 정렬, 탐욕적 알고리즘 |
 | 7주차 | 2026-11-16 | [11000. 강의실 배정](problems/week07/README.md) | Gold V | 정렬, 탐욕적 알고리즘, 우선순위 큐 |
 | 8주차 | 2026-11-23 | [2212. 센서](problems/week08/README.md) | Gold V | 정렬, 탐욕적 알고리즘 |
+| 9주차 | 2026-11-30 | [1781. 컵라면](problems/week09/README.md) | Gold II | 정렬, 탐욕적 알고리즘, 우선순위 큐 |
 
 ## 개인 브랜치에서 문제 가져오기
 
